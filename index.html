@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maisha Morium ❤️ Zahid Hasan</title>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --rose: #c8516a;
+  --gold: #c9973a;
+  --cream: #fdf6ee;
+  --blush: #fce8ef;
+  --deep-rose: #8b2d42;
+  --soft-gold: #f0d898;
+  --pale: #fff9f5;
+  --text-dark: #3a1f2a;
+  --text-mid: #6b3a4a;
+  --font-bn: 'Hind Siliguri', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+  --font-ar: 'Amiri', serif;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{background:var(--cream);color:var(--text-dark);font-family:var(--font-bn);overflow-x:hidden;}
+
+/* PARTICLES */
+#ptcls{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0;overflow:hidden;}
+.petal{position:absolute;animation:fallDown linear infinite;pointer-events:none;}
+@keyframes fallDown{0%{transform:translateY(-80px) rotate(0deg) scale(0.8);opacity:.9}100%{transform:translateY(110vh) rotate(540deg) scale(1.1);opacity:0}}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:.9rem 2rem;background:rgba(253,246,238,.95);backdrop-filter:blur(16px);border-bottom:1px solid rgba(200,81,106,.15);display:flex;align-items:center;justify-content:space-between;box-shadow:0 2px 20px rgba(200,81,106,.08);}
+.nav-logo{font-family:var(--font-serif);color:var(--deep-rose);font-size:1.05rem;font-style:italic;letter-spacing:.5px;}
+nav ul{list-style:none;display:flex;gap:1.8rem;}
+nav ul li a{color:var(--text-mid);text-decoration:none;font-size:.88rem;transition:color .2s;position:relative;padding-bottom:2px;}
+nav ul li a::after{content:'';position:absolute;bottom:0;left:0;width:0;height:1.5px;background:var(--rose);transition:width .3s;}
+nav ul li a:hover{color:var(--rose);}
+nav ul li a:hover::after{width:100%;}
+
+/* HERO */
+#hero{min-height:100vh;background:linear-gradient(150deg,#fef0f5 0%,#fffaf0 50%,#fef5e0 100%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative;padding:6rem 1.5rem 4rem;overflow:hidden;}
+.geo-bg{position:absolute;inset:0;opacity:.05;background-image:url("data:image/svg+xml,%3Csvg width='90' height='90' viewBox='0 0 90 90' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23c8516a' stroke-width='1'%3E%3Cpolygon points='45,5 85,25 85,65 45,85 5,65 5,25'/%3E%3Cpolygon points='45,14 76,31 76,59 45,76 14,59 14,31'/%3E%3Cpolygon points='45,23 67,37 67,53 45,67 23,53 23,37'/%3E%3C/g%3E%3C/svg%3E");background-size:90px 90px;}
+.bismillah{font-family:var(--font-ar);font-size:clamp(1.3rem,3.5vw,2rem);color:var(--gold);letter-spacing:2px;margin-bottom:1rem;animation:fadeInD 1.2s ease both;}
+.hero-title{font-family:var(--font-serif);font-size:clamp(2rem,6.5vw,4rem);color:var(--deep-rose);line-height:1.2;animation:fadeInD 1.4s ease both;}
+.hero-heart{color:var(--rose);display:inline-block;animation:hb 1.5s ease infinite;}
+@keyframes hb{0%,100%{transform:scale(1)}50%{transform:scale(1.3)}}
+.hero-sub{font-family:var(--font-bn);font-size:clamp(1rem,2.5vw,1.35rem);color:var(--text-mid);margin:.7rem 0 1.5rem;font-weight:400;letter-spacing:.5px;animation:fadeInU 1.6s ease both;}
+.divider{width:140px;height:1.5px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:1.2rem auto;}
+.hero-verse{font-family:var(--font-ar);font-size:clamp(1.15rem,3vw,1.7rem);color:var(--gold);margin:1rem 0 .3rem;animation:fadeInU 1.8s ease both;}
+.hero-verse-tr{font-size:.95rem;color:var(--text-mid);font-style:italic;animation:fadeInU 2s ease both;}
+.scroll-hint{position:absolute;bottom:2rem;left:50%;transform:translateX(-50%);font-size:.82rem;color:var(--text-mid);opacity:.65;animation:bounce 2s infinite;}
+@keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(-8px)}}
+@keyframes fadeInD{from{opacity:0;transform:translateY(-24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeInU{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+
+/* SECTION BASE */
+section{position:relative;z-index:1;}
+.sw{max-width:960px;margin:0 auto;padding:5.5rem 1.5rem;}
+.slbl{font-size:.72rem;letter-spacing:3px;text-transform:uppercase;color:var(--gold);font-weight:700;text-align:center;margin-bottom:.4rem;}
+.stitle{font-family:var(--font-serif);font-size:clamp(1.7rem,4.5vw,2.7rem);color:var(--deep-rose);text-align:center;line-height:1.3;margin-bottom:.7rem;}
+.ssub{text-align:center;color:var(--text-mid);font-size:1.02rem;line-height:1.85;max-width:620px;margin:0 auto 2.5rem;}
+
+/* COUNTDOWN */
+#countdown{background:linear-gradient(140deg,#6d1f33 0%,#a83850 40%,#c8516a 70%,#c9973a 100%);padding:5.5rem 1.5rem;text-align:center;position:relative;overflow:hidden;}
+#countdown::before{content:'';position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg width='70' height='70' viewBox='0 0 70 70' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='rgba(255,255,255,0.06)' stroke-width='1'%3E%3Cpolygon points='35,4 66,20 66,50 35,66 4,50 4,20'/%3E%3C/g%3E%3C/svg%3E");background-size:70px 70px;}
+#countdown .slbl{color:rgba(255,255,255,.65);position:relative;z-index:1;}
+#countdown .stitle{color:#fff;position:relative;z-index:1;}
+#countdown .ssub{color:rgba(255,255,255,.82);position:relative;z-index:1;}
+.cd-grid{display:flex;gap:1.4rem;justify-content:center;flex-wrap:wrap;margin:2rem 0;position:relative;z-index:1;}
+.cd-box{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:20px;padding:1.8rem 2.4rem;min-width:120px;backdrop-filter:blur(12px);transition:transform .3s,background .3s;cursor:default;}
+.cd-box:hover{transform:translateY(-6px);background:rgba(255,255,255,.2);}
+.cd-num{font-family:var(--font-serif);font-size:4rem;font-weight:700;color:#fff;display:block;line-height:1;}
+.cd-lbl{font-size:.82rem;color:rgba(255,255,255,.7);margin-top:.5rem;letter-spacing:2px;text-transform:uppercase;}
+
+/* TIMELINE */
+#timeline{background:linear-gradient(180deg,#fdf6ee 0%,var(--blush) 100%);}
+.tl{position:relative;padding:1rem 0;}
+.tl::before{content:'';position:absolute;left:50%;top:0;bottom:0;width:2px;background:linear-gradient(180deg,var(--soft-gold),var(--rose),var(--soft-gold));transform:translateX(-50%);}
+.tl-item{display:flex;align-items:center;gap:2rem;margin-bottom:3.5rem;position:relative;}
+.tl-item:nth-child(odd){flex-direction:row;}
+.tl-item:nth-child(even){flex-direction:row-reverse;}
+.tl-card{flex:1;background:#fff;border:1.5px solid rgba(200,81,106,.13);border-radius:24px;padding:2rem 2.2rem;box-shadow:0 8px 40px rgba(200,81,106,.08);transition:transform .3s,box-shadow .3s;}
+.tl-card:hover{transform:translateY(-6px);box-shadow:0 20px 55px rgba(200,81,106,.15);}
+.tl-date{font-size:.75rem;letter-spacing:2px;color:var(--gold);font-weight:700;text-transform:uppercase;margin-bottom:.5rem;}
+.tl-head{font-family:var(--font-serif);font-size:1.4rem;color:var(--deep-rose);margin-bottom:.8rem;}
+.tl-txt{color:var(--text-mid);line-height:1.95;font-size:1.02rem;}
+.tl-dot{width:20px;height:20px;border-radius:50%;background:var(--rose);border:3px solid #fff;box-shadow:0 0 0 4px var(--rose);flex-shrink:0;z-index:1;}
+.tl-spacer{flex:1;}
+
+/* ABOUT MAISHA */
+#maisha{background:#fff;}
+.poetry-card{background:linear-gradient(135deg,var(--blush),#fff9f0);border-left:4px solid var(--rose);border-radius:0 24px 24px 0;padding:2rem 2.5rem;margin:1.5rem 0;font-size:1.17rem;line-height:2.1;color:var(--text-dark);font-weight:500;transition:transform .3s,box-shadow .3s;}
+.poetry-card:hover{transform:translateX(8px);box-shadow:6px 0 30px rgba(200,81,106,.12);}
+.poetry-card.gold{border-left-color:var(--gold);}
+.emo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:1rem;margin-top:1.5rem;}
+.emo-card{background:linear-gradient(135deg,var(--blush),#fff9f5);border-radius:20px;padding:1.6rem 1.8rem;font-size:1.04rem;line-height:1.85;color:var(--text-mid);text-align:center;border:1px solid rgba(200,81,106,.1);transition:transform .3s,box-shadow .3s;}
+.emo-card:hover{transform:translateY(-5px);box-shadow:0 12px 35px rgba(200,81,106,.14);}
+
+/* WHY I LOVE YOU */
+#why{background:linear-gradient(135deg,var(--blush) 0%,#fff8f0 100%);}
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1.2rem;margin-top:2rem;}
+.int-card{background:#fff;border:1.5px solid rgba(200,81,106,.14);border-radius:20px;padding:1.8rem 1.4rem;text-align:center;cursor:pointer;transition:all .35s cubic-bezier(.34,1.56,.64,1);position:relative;overflow:hidden;min-height:140px;display:flex;align-items:center;justify-content:center;}
+.int-card::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,var(--blush),#fff9f0);opacity:0;transition:opacity .3s;z-index:0;}
+.int-card:hover{transform:translateY(-6px) scale(1.02);border-color:var(--rose);box-shadow:0 14px 45px rgba(200,81,106,.18);}
+.int-card:hover::after{opacity:1;}
+.card-inner{position:relative;z-index:1;width:100%;}
+.card-front .ci{font-size:2rem;margin-bottom:.6rem;}
+.card-front .cn{font-size:.7rem;color:var(--gold);font-weight:700;letter-spacing:2px;margin-bottom:.4rem;}
+.card-front .ct{font-size:.92rem;color:var(--text-mid);line-height:1.5;}
+.card-back-txt{font-size:.97rem;color:var(--deep-rose);line-height:1.7;font-weight:600;display:none;}
+.int-card.flipped .card-front{display:none;}
+.int-card.flipped .card-back-txt{display:block;}
+
+/* LOVE LETTERS */
+#letters{background:#fff;}
+.env-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:1.2rem;margin-top:2rem;}
+.envelope{background:linear-gradient(135deg,#fff,var(--blush));border:1.5px solid rgba(200,81,106,.18);border-radius:20px;padding:1.6rem 1.2rem;text-align:center;cursor:pointer;transition:all .35s ease;position:relative;overflow:hidden;}
+.envelope::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--rose),var(--gold));opacity:0;transition:opacity .3s;}
+.envelope:hover{transform:translateY(-5px) rotate(1deg);border-color:var(--rose);box-shadow:0 12px 35px rgba(200,81,106,.2);}
+.envelope:hover::before{opacity:1;}
+.envelope.opened{background:linear-gradient(135deg,#fff9f5,#fce8ef);}
+.env-icon{font-size:2.2rem;display:block;margin-bottom:.6rem;transition:transform .3s;}
+.envelope:hover .env-icon{transform:scale(1.2) rotate(-10deg);}
+.env-n{font-size:.72rem;color:var(--gold);font-weight:700;letter-spacing:1px;margin-bottom:.4rem;}
+.env-msg{font-size:.88rem;color:var(--text-mid);margin-top:.7rem;line-height:1.65;display:none;}
+.envelope.opened .env-msg{display:block;}
+
+/* PROMISE */
+#promise{background:linear-gradient(135deg,var(--blush) 0%,#fff9f0 100%);}
+.prom-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:1rem;margin-top:2rem;}
+.prom-item{display:flex;align-items:flex-start;gap:1rem;background:#fff;border-radius:18px;padding:1.3rem 1.5rem;transition:all .3s;border:1px solid rgba(200,81,106,.1);box-shadow:0 2px 15px rgba(200,81,106,.05);}
+.prom-item:hover{transform:translateX(8px);border-color:var(--rose);box-shadow:0 8px 28px rgba(200,81,106,.14);}
+.prom-num{background:linear-gradient(135deg,var(--rose),var(--deep-rose));color:#fff;font-weight:700;font-size:.82rem;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.prom-txt{color:var(--text-mid);line-height:1.75;font-size:1.02rem;padding-top:3px;}
+
+/* FUTURE DREAMS */
+#dreams{background:#fff;}
+.dreams-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(195px,1fr));gap:1.5rem;margin-top:2rem;}
+.dream-card{background:linear-gradient(160deg,var(--blush),#fff9f0);border-radius:24px;padding:2.2rem 1.5rem;text-align:center;border:1.5px solid rgba(200,81,106,.1);transition:all .35s ease;cursor:default;}
+.dream-card:hover{transform:translateY(-10px) scale(1.03);box-shadow:0 24px 60px rgba(200,81,106,.18);border-color:var(--rose);}
+.dream-icon{font-size:2.8rem;margin-bottom:1rem;display:block;}
+.dream-ttl{font-family:var(--font-serif);color:var(--deep-rose);font-size:1.12rem;margin-bottom:.6rem;}
+.dream-desc{color:var(--text-mid);font-size:.93rem;line-height:1.75;}
+
+/* DUA */
+#dua{background:var(--cream);}
+.dua-card{border-radius:28px;padding:3rem 2.5rem;text-align:center;margin:1.5rem 0;position:relative;overflow:hidden;}
+.dua-card.rose-bg{background:linear-gradient(140deg,#6d1f33,#a83850,#c8516a);}
+.dua-card.gold-bg{background:linear-gradient(140deg,#7a5010,#b07820,#c9973a);}
+.dua-card::before{content:'';position:absolute;inset:0;background-image:url("data:image/svg+xml,%3Csvg width='70' height='70' viewBox='0 0 70 70' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='rgba(255,255,255,0.07)' stroke-width='1'%3E%3Cpolygon points='35,4 66,20 66,50 35,66 4,50 4,20'/%3E%3Cpolygon points='35,12 58,26 58,44 35,58 12,44 12,26'/%3E%3C/g%3E%3C/svg%3E");background-size:70px 70px;}
+.dua-ar{font-family:var(--font-ar);font-size:1.8rem;margin-bottom:1rem;color:var(--soft-gold);position:relative;z-index:1;line-height:1.8;}
+.dua-bn{font-size:1.05rem;line-height:1.95;position:relative;z-index:1;color:rgba(255,255,255,.88);}
+
+/* MEMORY GARDEN */
+#garden{background:linear-gradient(135deg,var(--blush),#fff9f0);}
+.fl-grid{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;margin-top:2rem;}
+.fl-btn{font-size:2.6rem;cursor:pointer;transition:all .3s ease;border:none;background:rgba(255,255,255,.85);padding:.8rem;border-radius:50%;width:78px;height:78px;display:flex;align-items:center;justify-content:center;border:2px solid rgba(200,81,106,.1);box-shadow:0 4px 18px rgba(200,81,106,.09);}
+.fl-btn:hover{transform:scale(1.35) rotate(15deg);background:#fff;border-color:var(--rose);box-shadow:0 10px 30px rgba(200,81,106,.32);}
+#garden-msg{min-height:60px;margin-top:1.8rem;text-align:center;font-size:1.12rem;color:var(--deep-rose);font-weight:500;line-height:1.85;background:#fff;border-radius:20px;padding:1.6rem 2rem;border:1.5px solid rgba(200,81,106,.15);display:none;animation:fadeInU .5s ease both;box-shadow:0 8px 30px rgba(200,81,106,.08);}
+
+/* LOVE METER */
+#meter{background:#fff;padding:5.5rem 1.5rem;text-align:center;}
+.meter-wrap{max-width:520px;margin:0 auto;}
+.meter-bg{height:32px;background:var(--blush);border-radius:20px;overflow:hidden;margin:2rem 0 1rem;box-shadow:inset 0 2px 8px rgba(200,81,106,.12);}
+.meter-fill{height:100%;width:0%;background:linear-gradient(90deg,#f7a8b8,var(--rose),var(--gold),var(--rose),#f7a8b8);border-radius:20px;transition:width 2.8s cubic-bezier(.25,1,.5,1);background-size:300% 100%;animation:shimmer 3s linear infinite paused;}
+.meter-fill.active{animation-play-state:running;}
+@keyframes shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+.meter-lbl{font-family:var(--font-serif);font-size:2rem;color:var(--deep-rose);}
+
+/* ============================================================
+   SURPRISE SECTION — fully redesigned
+   ============================================================ */
+#surprise{background:linear-gradient(160deg,#fff0f5 0%,#fffaf0 50%,#fff5e0 100%);padding:6rem 1.5rem;text-align:center;position:relative;overflow:hidden;}
+#surprise::before{content:'';position:absolute;inset:0;opacity:.04;background-image:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23c8516a' stroke-width='.8'%3E%3Cpolygon points='30,3 57,18 57,42 30,57 3,42 3,18'/%3E%3C/g%3E%3C/svg%3E");background-size:60px 60px;}
+
+.sur-btn{background:linear-gradient(135deg,#e85c7a,var(--deep-rose));color:#fff;border:none;border-radius:60px;padding:1.4rem 4rem;font-family:var(--font-bn);font-size:1.3rem;font-weight:600;cursor:pointer;box-shadow:0 16px 50px rgba(200,81,106,.45);transition:all .35s;animation:pulseGlow 2.5s ease infinite;position:relative;z-index:1;}
+.sur-btn:hover{transform:scale(1.07) translateY(-3px);box-shadow:0 22px 60px rgba(200,81,106,.6);}
+@keyframes pulseGlow{0%,100%{box-shadow:0 16px 50px rgba(200,81,106,.45)}50%{box-shadow:0 16px 70px rgba(200,81,106,.75)}}
+
+#sur-reveal{display:none;margin:2.5rem auto 0;background:#fff;border-radius:28px;padding:3rem 2.8rem;border:2px solid rgba(200,81,106,.2);box-shadow:0 30px 80px rgba(200,81,106,.16);animation:popIn .6s cubic-bezier(.34,1.56,.64,1);max-width:620px;position:relative;z-index:1;}
+@keyframes popIn{from{opacity:0;transform:scale(.85) translateY(20px)}to{opacity:1;transform:scale(1) translateY(0)}}
+#sur-reveal p{font-size:1.15rem;color:var(--text-dark);line-height:2;margin-bottom:.6rem;}
+
+/* RAIN SECTION — redesigned card */
+.rain-wrap{margin-top:4rem;position:relative;z-index:1;}
+.rain-card{background:#fff;border-radius:28px;padding:3rem 2.5rem;max-width:540px;margin:0 auto;border:1.5px solid rgba(200,81,106,.15);box-shadow:0 12px 50px rgba(200,81,106,.1);}
+.rain-card-icon{font-size:3.5rem;margin-bottom:1rem;display:block;animation:rainFloat 3s ease-in-out infinite;}
+@keyframes rainFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.rain-card h3{font-family:var(--font-serif);color:var(--deep-rose);font-size:1.7rem;margin-bottom:.6rem;}
+.rain-card p{color:var(--text-mid);font-size:1rem;line-height:1.8;margin-bottom:1.8rem;}
+.rain-btn{background:linear-gradient(135deg,#d4a017,var(--gold));color:#fff;border:none;border-radius:50px;padding:1.1rem 3.2rem;font-family:var(--font-bn);font-size:1.12rem;font-weight:600;cursor:pointer;box-shadow:0 10px 35px rgba(201,151,58,.45);transition:all .35s;display:inline-flex;align-items:center;gap:.6rem;}
+.rain-btn:hover{transform:scale(1.06) translateY(-3px);box-shadow:0 16px 45px rgba(201,151,58,.6);}
+.rain-btn span.icon{font-size:1.4rem;}
+
+/* LOVE NOTE RAIN — fixed positioning */
+#rain-container{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:9999;overflow:hidden;}
+.love-note{position:absolute;top:-80px;font-size:.82rem;color:var(--rose);font-weight:600;background:#fff;border:1.5px solid rgba(200,81,106,.3);border-radius:12px;padding:7px 14px;animation:noteRain linear forwards;white-space:nowrap;box-shadow:0 4px 16px rgba(200,81,106,.18);}
+@keyframes noteRain{0%{transform:translateY(0) rotate(-8deg);opacity:1}20%{opacity:1}80%{opacity:.8}100%{transform:translateY(110vh) rotate(8deg);opacity:0}}
+
+/* EXPLOSION */
+#explosion{position:fixed;inset:0;z-index:9998;pointer-events:none;display:none;}
+.exp-f{position:absolute;animation:explode ease-out forwards;}
+@keyframes explode{0%{transform:translate(0,0) scale(0) rotate(0);opacity:1}100%{transform:translate(var(--tx),var(--ty)) scale(1.3) rotate(360deg);opacity:0}}
+
+/* FINAL */
+#final{min-height:100vh;background:linear-gradient(160deg,#6d1f33 0%,#a83850 30%,#c8516a 60%,#c9973a 100%);display:flex;align-items:center;justify-content:center;text-align:center;padding:5rem 1.5rem;position:relative;overflow:hidden;}
+#final::before{content:'';position:absolute;inset:0;opacity:.09;background-image:url("data:image/svg+xml,%3Csvg width='110' height='110' viewBox='0 0 110 110' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='white' stroke-width='.8'%3E%3Cpolygon points='55,6 104,30 104,80 55,104 6,80 6,30'/%3E%3Cpolygon points='55,18 92,38 92,72 55,92 18,72 18,38'/%3E%3Cpolygon points='55,30 80,46 80,64 55,80 30,64 30,46'/%3E%3C/g%3E%3C/svg%3E");background-size:110px 110px;}
+.final-in{position:relative;z-index:1;max-width:720px;margin:0 auto;}
+.final-ttl{font-family:var(--font-serif);font-size:clamp(1.9rem,5.5vw,3.2rem);color:#fff;line-height:1.45;margin-bottom:1.8rem;}
+.final-sub{font-size:1.12rem;color:rgba(255,255,255,.88);line-height:2.1;margin-bottom:2.5rem;}
+.final-sign{font-family:var(--font-serif);font-size:1.55rem;color:var(--soft-gold);font-style:italic;}
+.star-row span{font-size:1.6rem;animation:twinkle 2s ease infinite;display:inline-block;}
+@keyframes twinkle{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.25;transform:scale(.55)}}
+
+/* SCROLL REVEAL */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+
+@media(max-width:640px){
+  .tl::before{left:18px;}
+  .tl-item,.tl-item:nth-child(even){flex-direction:column;padding-left:46px;}
+  .tl-dot{position:absolute;left:10px;top:22px;}
+  .tl-spacer{display:none;}
+  nav ul{display:none;}
+  .cards-grid{grid-template-columns:repeat(2,1fr);}
+  .env-grid{grid-template-columns:repeat(2,1fr);}
+  .rain-card{padding:2rem 1.5rem;}
+}
+</style>
+</head>
+<body>
+
+<div id="ptcls"></div>
+<div id="explosion"></div>
+<!-- Fixed rain container — always in DOM, notes appended here -->
+<div id="rain-container"></div>
+
+<nav>
+  <div class="nav-logo">Maisha ❤️ Zahid</div>
+  <ul>
+    <li><a href="#timeline">গল্প</a></li>
+    <li><a href="#maisha">মাইশা</a></li>
+    <li><a href="#why">ভালোবাসা</a></li>
+    <li><a href="#promise">প্রতিশ্রুতি</a></li>
+    <li><a href="#gallery">গ্যালারি</a></li>
+    <li><a href="#final">সমাপ্তি</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="geo-bg"></div>
+  <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</div>
+  <div class="divider"></div>
+  <h1 class="hero-title">Maisha Morium <span class="hero-heart">❤️</span><br>Zahid Hasan</h1>
+  <p class="hero-sub">A Love Story Written By Allah ✨</p>
+  <div class="divider"></div>
+  <div class="hero-verse">وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً</div>
+  <div class="hero-verse-tr">"তিনি তোমাদের মধ্যে ভালোবাসা ও দয়া স্থাপন করেছেন।" — সূরা আর-রূম ৩০:২১</div>
+  <div class="divider" style="margin-top:1.4rem"></div>
+  <p style="color:var(--text-mid);font-size:1.05rem;margin-top:.6rem;line-height:1.9">
+    এই পৃষ্ঠাটি শুধু তোমার জন্য — আমার মাইশার জন্য 🌹<br>
+    <small style="font-size:.88rem;opacity:.65">ভালোবাসা দিয়ে তৈরি · Zahid Hasan</small>
+  </p>
+  <div class="scroll-hint">🌸 নিচে স্ক্রোল করো</div>
+</section>
+
+<!-- COUNTDOWN -->
+<section id="countdown">
+  <div class="slbl">Wedding Countdown</div>
+  <h2 class="stitle" style="color:#fff;position:relative;z-index:1;">বিয়ের দিন আসছে 💍</h2>
+  <p class="ssub" style="position:relative;z-index:1;">আর মাত্র কিছুদিন — তারপর তুমি হবে আমার স্ত্রী, আমার জান্নাতের পথে চলার সঙ্গী।</p>
+  <div class="cd-grid">
+    <div class="cd-box"><span class="cd-num" id="cd-d">--</span><div class="cd-lbl">দিন</div></div>
+    <div class="cd-box"><span class="cd-num" id="cd-h">--</span><div class="cd-lbl">ঘন্টা</div></div>
+    <div class="cd-box"><span class="cd-num" id="cd-m">--</span><div class="cd-lbl">মিনিট</div></div>
+    <div class="cd-box"><span class="cd-num" id="cd-s">--</span><div class="cd-lbl">সেকেন্ড</div></div>
+  </div>
+  <p style="color:rgba(255,255,255,.7);font-size:.93rem;margin-top:.8rem;position:relative;z-index:1;">🗓 ১৫ জুন ২০২৬ — আমাদের বিয়ের দিন</p>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline">
+  <div class="sw">
+    <div class="slbl">Our Story</div>
+    <h2 class="stitle">আমাদের প্রেমের গল্প 🌹</h2>
+    <p class="ssub">আল্লাহর লেখা প্রতিটি মুহূর্ত — আমাদের হৃদয়ে চিরকাল অমর হয়ে থাকবে।</p>
+    <div class="tl">
+
+      <div class="tl-item reveal">
+        <div class="tl-card">
+          <div class="tl-date">৭ আগস্ট ২০২৬</div>
+          <div class="tl-head">আমাদের প্রথম কথা 💬</div>
+          <p class="tl-txt">৭ আগস্ট ২০২৬, আল্লাহর ইচ্ছায় আমাদের প্রথম কথা হয়েছিল। তখনও বুঝিনি যে এই মানুষটাই একদিন আমার সবচেয়ে প্রিয় হয়ে উঠবে। কিন্তু মনের গভীরে কোথাও যেন একটা অনুভূতি ছিল — এই পরিচয়টা সাধারণ না।</p>
+        </div>
+        <div class="tl-dot"></div>
+        <div class="tl-spacer"></div>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-spacer"></div>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-date">প্রথম দেখার আগের দিন 🤲</div>
+          <div class="tl-head">সাহসের একটি মুহূর্ত</div>
+          <p class="tl-txt">তোমার সাথে দেখা করার আগের দিন তুমি নিজে থেকে তোমার পরিবারকে আমাদের ব্যাপারে জানালে। সেটা অনেক সাহসের কাজ ছিল, আর আমি সেদিন থেকেই বুঝতে পারলাম — এই সম্পর্কটা তোমার কাছেও অনেক গুরুত্বপূর্ণ।</p>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-card">
+          <div class="tl-date">২৩ আগস্ট ২০২৬</div>
+          <div class="tl-head">প্রথমবার তোমাকে দেখলাম 👁️</div>
+          <p class="tl-txt">২৩ আগস্ট ২০২৬ — প্রথমবার তোমাকে সামনে দেখলাম। সেই মুহূর্তটা আমার মনে গেঁথে গেছে। তোমাকে দেখে মনের ভেতর একটাই কথা এলো — "এই মানুষটাই আমার।"</p>
+          <br>
+          <p class="tl-txt" style="color:var(--rose);font-weight:600;font-style:italic">"সেদিন তোমাকে দেখে মনে হয়েছিল — এ যেন আমার ভবিষ্যৎ স্ত্রী, আমার ঘরের মানুষ।"</p>
+        </div>
+        <div class="tl-dot"></div>
+        <div class="tl-spacer"></div>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-spacer"></div>
+        <div class="tl-dot"></div>
+        <div class="tl-card">
+          <div class="tl-date">দুই মাসের যাত্রা 🌙</div>
+          <div class="tl-head">বহু বছরের পরিচয়ের মতো</div>
+          <p class="tl-txt">মাত্র দুই মাসের পরিচয়, কিন্তু মনে হয় যেন বহু বছর ধরে চিনি তোমাকে। আল্লাহ যখন কাউকে তোমার জন্য লিখে রাখেন, তখন সময়ের হিসাব থাকে না।</p>
+        </div>
+      </div>
+
+      <div class="tl-item reveal">
+        <div class="tl-card" style="border-color:rgba(201,151,58,.4);background:linear-gradient(135deg,#fff9f0,#fff);">
+          <div class="tl-date" style="color:var(--gold)">১৫ জুন ২০২৬ ✨</div>
+          <div class="tl-head" style="color:var(--gold)">আমাদের বিয়ের দিন 💍</div>
+          <p class="tl-txt">এই দিনটার জন্য আমি প্রতিটা সকাল অপেক্ষা করছি। সেদিন তুমি আমার স্ত্রী হবে, আর আমি তোমার স্বামী।</p>
+        </div>
+        <div class="tl-dot" style="background:var(--gold);box-shadow:0 0 0 4px var(--gold)"></div>
+        <div class="tl-spacer"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT MAISHA -->
+<section id="maisha">
+  <div class="sw">
+    <div class="slbl">About Her</div>
+    <h2 class="stitle">আমার মাইশা ❤️</h2>
+    <p class="ssub">এই পৃথিবীতে অনেক সুন্দর জিনিস আছে, কিন্তু তোমার মতো কেউ নেই।</p>
+
+    <div class="poetry-card reveal">
+      তুমি আয়নার সৌন্দর্যের চেয়েও সুন্দর,<br>
+      তুমি ফুলের সুবাসের চেয়েও মিষ্টি।<br>
+      তুমি নিজেকে যতটা সাধারণ ভাবো,<br>
+      আমার চোখে তুমি ততটাই অসাধারণ।
+    </div>
+
+    <div class="poetry-card gold reveal">
+      তোমার হাসি আমার দিনের সূর্য,<br>
+      তোমার কণ্ঠ আমার মনের প্রশান্তি,<br>
+      তোমার উপস্থিতি আমার জীবনের সবচেয়ে সুন্দর উপহার।
+    </div>
+
+    <div class="poetry-card reveal">
+      তুমি শুধু সুন্দর নও,<br>
+      তুমি আমার শান্তি, আমার দোয়া,<br>
+      আমার সুখ, আমার ভবিষ্যৎ,<br>
+      আমার সবকিছু।
+    </div>
+
+    <div class="emo-grid reveal">
+      <div class="emo-card">তোমার মন খারাপ হলে আমার পৃথিবীটাও যেন একটু অন্ধকার হয়ে যায়।</div>
+      <div class="emo-card">তোমার হাসিই আমার সবচেয়ে প্রিয় দৃশ্য — পৃথিবীর সব সুন্দরের চেয়ে।</div>
+      <div class="emo-card">তোমাকে ছাড়া ভবিষ্যৎ কল্পনা করতে চাই না। তুমি আছো বলেই স্বপ্ন দেখতে ভালো লাগে।</div>
+      <div class="emo-card">আমি চাই জীবনের প্রতিটি সুখ-দুঃখে আমরা একসাথে থাকি।</div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY I LOVE YOU -->
+<section id="why">
+  <div class="sw">
+    <div class="slbl">20 Reasons</div>
+    <h2 class="stitle">কেন তোমাকে ভালোবাসি 💕</h2>
+    <p class="ssub">প্রতিটি কার্ডে ক্লিক করো — একটি একটি করে কারণ খুলবে।</p>
+    <div class="cards-grid" id="why-grid"></div>
+  </div>
+</section>
+
+<!-- LOVE LETTERS -->
+<section id="letters">
+  <div class="sw">
+    <div class="slbl">Secret Love Letters</div>
+    <h2 class="stitle">গোপন চিঠি 💌</h2>
+    <p class="ssub">প্রতিটি খামে ক্লিক করো — তোমার জন্য লুকানো ভালোবাসার কথা আছে।</p>
+    <div class="env-grid" id="env-grid"></div>
+  </div>
+</section>
+
+<!-- PROMISE -->
+<section id="promise">
+  <div class="sw">
+    <div class="slbl">My Promises</div>
+    <h2 class="stitle">আমার প্রতিশ্রুতি 🤝</h2>
+    <p class="ssub">আল্লাহকে সাক্ষী রেখে তোমাকে যে কথা দিচ্ছি — প্রতিটি কথা আমার হৃদয় থেকে।</p>
+    <div class="prom-grid" id="prom-grid"></div>
+  </div>
+</section>
+
+<!-- FUTURE DREAMS -->
+<section id="dreams">
+  <div class="sw">
+    <div class="slbl">Future Dreams</div>
+    <h2 class="stitle">আমাদের স্বপ্ন 🌙</h2>
+    <p class="ssub">তোমার হাত ধরে যে স্বপ্নগুলো দেখতে চাই — প্রতিটি স্বপ্নে তুমি আছো।</p>
+    <div class="dreams-grid">
+      <div class="dream-card reveal"><span class="dream-icon">🕋</span><div class="dream-ttl">Umrah Together</div><div class="dream-desc">একসাথে আল্লাহর ঘর জিয়ারত করতে চাই।</div></div>
+      <div class="dream-card reveal"><span class="dream-icon">🏡</span><div class="dream-ttl">আমাদের প্রথম ঘর</div><div class="dream-desc">তোমার হাসি আর আমার ভালোবাসায় ভরা একটি ছোট্ট সুন্দর সংসার।</div></div>
+      <div class="dream-card reveal"><span class="dream-icon">👴👵</span><div class="dream-ttl">একসাথে বুড়ো হওয়া</div><div class="dream-desc">চুল পেকে যাক — তবু তোমার হাত ধরে থাকতে চাই।</div></div>
+      <div class="dream-card reveal"><span class="dream-icon">👶</span><div class="dream-ttl">নেক সন্তান</div><div class="dream-desc">আল্লাহর রাস্তায় চলা সৎ ও সুন্দর মনের সন্তান।</div></div>
+      <div class="dream-card reveal"><span class="dream-icon">🌺</span><div class="dream-ttl">জান্নাত একসাথে</div><div class="dream-desc">আল্লাহর রহমতে জান্নাতে পাশাপাশি থাকার দোয়া।</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- DUA -->
+<section id="dua">
+  <div class="sw">
+    <div class="slbl">Islamic Prayers</div>
+    <h2 class="stitle">আমাদের বিবাহের দোয়া 🤲</h2>
+    <p class="ssub">আল্লাহ আমাদের সম্পর্কে ভালোবাসা, রহমত ও বরকত দান করুন।</p>
+    <div class="dua-card rose-bg reveal">
+      <div class="dua-ar">بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ</div>
+      <div class="dua-bn">হে আল্লাহ! তুমি আমাদের বিবাহে বরকত দাও এবং আমাদের কল্যাণের মধ্যে একত্রিত করো।</div>
+    </div>
+    <div class="dua-card gold-bg reveal">
+      <div class="dua-ar">رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ</div>
+      <div class="dua-bn">হে আমাদের প্রতিপালক! আমাদের স্বামী-স্ত্রীর মধ্যে এবং সন্তানদের মাঝে চোখের শীতলতা দান করো।</div>
+    </div>
+    <div class="dua-card rose-bg reveal">
+      <div class="dua-ar" style="font-size:1.4rem">اللَّهُمَّ أَلِّفْ بَيْنَ قُلُوبِنَا</div>
+      <div class="dua-bn">হে আল্লাহ! আমাদের দুটি হৃদয়কে একত্রিত করো এবং আমাদের ভালোবাসা চিরস্থায়ী করো। আমীন।</div>
+    </div>
+  </div>
+</section>
+
+<!-- MEMORY GARDEN -->
+<section id="garden">
+  <div class="sw" style="text-align:center">
+    <div class="slbl">Memory Garden</div>
+    <h2 class="stitle">স্মৃতির বাগান 🌸</h2>
+    <p class="ssub">প্রতিটি ফুলে ক্লিক করো — একটি বিশেষ স্মৃতি খুলবে।</p>
+    <div class="fl-grid" id="fl-grid"></div>
+    <div id="garden-msg"></div>
+  </div>
+</section>
+
+<!-- LOVE METER -->
+<section id="meter">
+  <div class="slbl">Love Meter</div>
+  <h2 class="stitle">ভালোবাসার পরিমাণ 💖</h2>
+  <div class="meter-wrap">
+    <p style="color:var(--text-mid);font-size:1rem;margin-bottom:1.5rem">আল্লাহ আমাদের ভালোবাসা যতটুকু লিখে রেখেছেন...</p>
+    <div class="meter-bg"><div class="meter-fill" id="mfill"></div></div>
+    <div class="meter-lbl" id="mlbl">০%</div>
+    <p style="color:var(--text-mid);font-size:.93rem;margin-top:.8rem">✨ আল্লাহর লেখনীতে — ১০০% Maktub</p>
+  </div>
+</section>
+
+<!-- SURPRISE -->
+<section id="surprise">
+  <div class="slbl" style="position:relative;z-index:1;">Hidden Surprise</div>
+  <h2 class="stitle" style="position:relative;z-index:1;">তোমার জন্য লুকানো কিছু আছে 🎁</h2>
+  <p style="color:var(--text-mid);margin-bottom:2rem;font-size:1.05rem;position:relative;z-index:1;">নিচের বাটনে একবার ক্লিক করো...</p>
+  <button class="sur-btn" onclick="revealSurprise()">মাইশা, এটা ক্লিক করো ❤️</button>
+  <div id="sur-reveal">
+    <div style="font-size:3rem;margin-bottom:1.2rem">🌹💕🌹</div>
+    <p style="font-size:1.35rem;color:var(--deep-rose);font-weight:700;margin-bottom:1.3rem">তুমি আমার জীবনের সবচেয়ে সুন্দর সিদ্ধান্ত।</p>
+    <p>আমি আল্লাহর কাছে সবসময় শুকরিয়া আদায় করবো তোমাকে পাওয়ার জন্য।</p>
+    <p style="margin-top:.9rem">তুমি জানো না তুমি কতটা বিশেষ। তোমার হাসিতে আমার কতটা ভালো লাগে। শুধু এটুকু জানো — আমি তোমাকে প্রতিদিন আরেকটু বেশি ভালোবাসি।</p>
+    <div style="margin-top:1.6rem;font-size:1.6rem">🌺🌸🌹🌸🌺</div>
+  </div>
+
+  <!-- RAIN CARD -->
+  <div class="rain-wrap">
+    <div class="rain-card">
+      <span class="rain-card-icon">🌧️</span>
+      <h3>ভালোবাসার বৃষ্টি</h3>
+      <p>বাটনে ক্লিক করো — আকাশ থেকে ভালোবাসার কথাগুলো ঝরে পড়বে তোমার জন্য 💕</p>
+      <button class="rain-btn" id="rainBtn" onclick="startRain()">
+        <span class="icon">💕</span> ভালোবাসার বৃষ্টি শুরু করো
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL -->
+<section id="final">
+  <div class="final-in">
+    <div class="star-row" style="margin-bottom:2rem">
+      <span style="animation-delay:0s">⭐</span>
+      <span style="animation-delay:.3s">🌙</span>
+      <span style="animation-delay:.6s">⭐</span>
+      <span style="animation-delay:.9s">✨</span>
+      <span style="animation-delay:1.2s">🌹</span>
+      <span style="animation-delay:1.5s">✨</span>
+      <span style="animation-delay:1.8s">⭐</span>
+    </div>
+    <h2 class="final-ttl">
+      মাইশা মরিয়ম,<br>
+      তুমি আমার জীবনের সবচেয়ে সুন্দর উপহার।
+    </h2>
+    <p class="final-sub">
+      তোমাকে পেয়ে আমি নিজেকে সৌভাগ্যবান মনে করি।<br>
+      আমি চাই পৃথিবীর জীবন থেকে জান্নাত পর্যন্ত আমরা একসাথে থাকি।<br><br>
+      আল্লাহ আমাদের দু'জনকে এক করে দিন —<br>
+      দুনিয়াতে এবং জান্নাতেও। <strong style="color:var(--soft-gold)">আমীন।</strong> 🤲
+    </p>
+    <div style="width:200px;height:1.5px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.5),transparent);margin:2rem auto"></div>
+    <div class="final-sign">Forever Yours,<br>Zahid Hasan ❤️</div>
+    <div style="margin-top:2.5rem;font-size:2rem;letter-spacing:.3rem">🌹 🌸 💕 🌸 🌹</div>
+  </div>
+</section>
+
+<script>
+// === PARTICLES ===
+(function(){
+  const p=document.getElementById('ptcls');
+  const s=['🌸','🌹','🌺','💕','✨','🌷','💖','⭐','🌼'];
+  for(let i=0;i<28;i++){
+    const e=document.createElement('div');
+    e.className='petal';
+    e.textContent=s[Math.floor(Math.random()*s.length)];
+    e.style.cssText='left:'+Math.random()*100+'%;font-size:'+(11+Math.random()*13)+'px;animation-duration:'+(7+Math.random()*9)+'s;animation-delay:'+Math.random()*10+'s;';
+    p.appendChild(e);
+  }
+})();
+
+// === COUNTDOWN — 15 June 2026 ===
+function tick(){
+  const t=new Date('2026-06-15T00:00:00'),n=new Date(),d=t-n;
+  if(d<=0){['cd-d','cd-h','cd-m','cd-s'].forEach(function(id){document.getElementById(id).textContent='০';});return;}
+  const dd=Math.floor(d/86400000),hh=Math.floor((d%86400000)/3600000),mm=Math.floor((d%3600000)/60000),ss=Math.floor((d%60000)/1000);
+  document.getElementById('cd-d').textContent=dd;
+  document.getElementById('cd-h').textContent=String(hh).padStart(2,'0');
+  document.getElementById('cd-m').textContent=String(mm).padStart(2,'0');
+  document.getElementById('cd-s').textContent=String(ss).padStart(2,'0');
+}
+setInterval(tick,1000);tick();
+
+// === WHY I LOVE YOU ===
+var reasons=['তোমার হাসি পৃথিবীর সবচেয়ে সুন্দর দৃশ্য','তুমি সাহসী — নিজের পরিবারকে জানানোর সেই সাহস আমাকে মুগ্ধ করেছিল','তোমার মনটা পরিষ্কার ও সৎ — এটা সবার থাকে না','তুমি পরিবারকে ভালোবাসো, সেটা দেখে ভালো লাগে','তুমি আল্লাহকে ভয় করো — এটাই তোমার সবচেয়ে বড় গুণ','তোমার কণ্ঠস্বর আমার মনকে শান্ত করে','তুমি সত্যবাদী — মিথ্যা দিয়ে সম্পর্ক রাখতে চাওনি','তোমার চোখে একটা নিষ্পাপ ভালোবাসা আছে','তুমি আমাকে বিশ্বাস করেছিলে — সেটা ছোট ব্যাপার না','তোমার উপস্থিতিতেই আমি শান্তি পাই','তুমি দ্বীনদার — আল্লাহর পথে চলো','তুমি ভদ্র ও বিনয়ী','তোমার হৃদয়ে উষ্ণতা আছে যা অনুভব করা যায়','তুমি বিশ্বস্ত — এটাই সংসারের ভিত্তি','তোমাকে দেখলেই মনে আনন্দ আসে','তোমার সঙ্গ আমাকে আরও ভালো মানুষ করে তোলে','তুমি যত্নশীল','তোমার জন্য প্রতিদিন কৃতজ্ঞ থাকি','তুমি আমার সেরা বন্ধু হয়ে উঠেছ','তুমি আল্লাহর দেওয়া সেরা উপহার আমার জন্য'];
+var wg=document.getElementById('why-grid');
+reasons.forEach(function(r,i){
+  var c=document.createElement('div');
+  c.className='int-card';
+  c.innerHTML='<div class="card-inner"><div class="card-front"><div class="ci">💕</div><div class="cn">#'+String(i+1).padStart(2,'0')+'</div><div class="ct">কারণ জানতে ক্লিক করো</div></div><div class="card-back-txt">'+r+'</div></div>';
+  c.addEventListener('click',function(){c.classList.toggle('flipped');});
+  wg.appendChild(c);
+});
+
+// === LOVE LETTERS ===
+var letters=['তোমার চোখে যখন হাসি ফোটে, আমার পুরো পৃথিবী আলোকিত হয়ে যায়।','তুমি আমার জীবনের সেই অধ্যায় যেটা পড়তে পড়তে ক্লান্ত হওয়া যায় না।','প্রতিটি সকালে আমি আল্লাহকে ধন্যবাদ দিই তোমাকে পাঠানোর জন্য।','যেদিন প্রথম তোমার কণ্ঠ শুনেছিলাম, সেদিনই বুঝেছিলাম — এই কণ্ঠই আমার প্রশান্তি।','তুমি নিজেকে যতটা সাধারণ মনে করো, আমার কাছে তুমি ততটাই অনন্য।','আমি চাই প্রতিটি রাত তুমি শান্তিতে ঘুমাও — তোমার শান্তিই আমার শান্তি।','তুমি কখনো একা নও — আমি সবসময় তোমার পাশে আছি, থাকবো।','তোমাকে ভালোবাসা আমার জীবনের সবচেয়ে সহজ ও সুন্দর কাজ।','তোমার প্রতিটি ছোট্ট স্বপ্ন পূরণ করাই আমার লক্ষ্য।','আমি শুধু তোমার স্বামী না — তোমার বন্ধু, তোমার সঙ্গী, তোমার সুরক্ষা।'];
+var eg=document.getElementById('env-grid');
+letters.forEach(function(l,i){
+  var e=document.createElement('div');
+  e.className='envelope';
+  e.innerHTML='<span class="env-icon">💌</span><div class="env-n">চিঠি '+(i+1)+'</div><div class="env-msg">'+l+'</div>';
+  e.addEventListener('click',function(){
+    e.classList.toggle('opened');
+    e.querySelector('.env-icon').textContent=e.classList.contains('opened')?'💕':'💌';
+  });
+  eg.appendChild(e);
+});
+
+// === PROMISES ===
+var promises=['আমি সবসময় তোমাকে সম্মান করবো।','আমি তোমার কথা মনোযোগ দিয়ে শুনবো।','আমি তোমার পাশে থাকবো — সুখে ও দুঃখে।','আমি তোমার মন খারাপের কারণ দূর করার চেষ্টা করবো।','আমি তোমাকে প্রতিদিন নতুন করে ভালোবাসবো।','আমি কখনো তোমাকে একা ছেড়ে যাবো না।','আমি তোমার স্বপ্নকে আমার নিজের স্বপ্ন মনে করবো।','আমি তোমার পরিবারকে আমার পরিবারের মতো সম্মান করবো।','আমি তোমার সাথে সবসময় সৎ থাকবো।','আমি তোমার মতামতকে গুরুত্ব দেবো।','আমি একসাথে দ্বীন মানার চেষ্টা করবো।','আমি তোমার কান্নাকে হাসিতে পরিণত করতে চাইবো।','আমি তোমার প্রতি সবসময় ধৈর্যশীল থাকবো।','আমি তোমার জন্য সবচেয়ে ভালো মানুষ হওয়ার চেষ্টা করবো।','আমি আমাদের সংসারকে আল্লাহর রহমতে ভরিয়ে রাখতে চাইবো।','আমি তোমাকে কখনো মূল্যহীন অনুভব করতে দেবো না।','আমি তোমার কাছে কখনো অহংকার করবো না।','আমি তোমাকে নিরাপদ ও সুরক্ষিত রাখার চেষ্টা করবো।','আমি বৃদ্ধ বয়সেও তোমার হাত ধরে থাকবো।','আমি দুনিয়া ও আখিরাতে তোমার সঙ্গী হতে চাই।'];
+var pg=document.getElementById('prom-grid');
+promises.forEach(function(p,i){
+  var el=document.createElement('div');
+  el.className='prom-item reveal';
+  el.innerHTML='<div class="prom-num">'+(i+1)+'</div><div class="prom-txt">'+p+'</div>';
+  pg.appendChild(el);
+});
+
+// === MEMORY GARDEN ===
+var fmsg=['৭ আগস্ট — প্রথম কথার সেই মুহূর্ত আমার মনে আজীবন থাকবে। তুমি কথা বলতেই আমি বুঝেছিলাম, এই মানুষটা অন্যরকম।','২৩ আগস্ট — প্রথমবার তোমাকে দেখার সেই মুহূর্ত। আমার মন বলে উঠেছিল — হ্যাঁ, এই মানুষটাই।','সেই দিনটা যেদিন তুমি তোমার পরিবারকে আমাদের কথা জানালে — তোমার সাহস দেখে আমি অভিভূত হয়েছিলাম।','আমাদের প্রতিটি কথোপকথন — প্রতিটি কথা আমার হৃদয়ে গেঁথে আছে।','সেই মুহূর্তগুলো যখন তুমি হেসেছিলে — সেই হাসি আমার মনে আজও তাজা।','দুই মাসের ছোট্ট পরিচয়, কিন্তু মনে হয় যেন বহু জীবনের বন্ধন।','তোমার বিশ্বাস — আমার প্রতি তোমার ভরসা — সেটাই আমার সবচেয়ে বড় পাওয়া।','১৫ জুনের স্বপ্ন — সেদিনের অপেক্ষায় প্রতিটা দিন কাটছে।'];
+var fl=['🌸','🌹','🌺','🌷','🌼','💐','🌻','🌾'];
+var flg=document.getElementById('fl-grid');
+fl.forEach(function(f,i){
+  var b=document.createElement('button');
+  b.className='fl-btn';b.textContent=f;b.setAttribute('aria-label','স্মৃতি দেখো');
+  b.addEventListener('click',function(){
+    var m=document.getElementById('garden-msg');
+    m.style.display='block';m.textContent=fmsg[i%fmsg.length];
+    m.style.animation='none';setTimeout(function(){m.style.animation='';},10);
+  });
+  flg.appendChild(b);
+});
+
+// === METER ===
+var mObs=new IntersectionObserver(function(en){
+  en.forEach(function(e){
+    if(e.isIntersecting){
+      var f=document.getElementById('mfill');
+      f.style.width='100%';f.classList.add('active');
+      var n=0;
+      var t=setInterval(function(){
+        n++;
+        if(n>=100){clearInterval(t);document.getElementById('mlbl').textContent='১০০% Written By Allah 💖';}
+        else document.getElementById('mlbl').textContent=n+'%';
+      },28);
+      mObs.disconnect();
+    }
+  });
+},{threshold:.3});
+mObs.observe(document.getElementById('meter'));
+
+// === SURPRISE ===
+function revealSurprise(){
+  document.getElementById('sur-reveal').style.display='block';
+  boom();
+}
+function boom(){
+  var ex=document.getElementById('explosion');ex.style.display='block';ex.innerHTML='';
+  var it=['🌹','🌸','💕','✨','🌺','💖','🌷','⭐','🌼','💝'];
+  for(var i=0;i<70;i++){
+    var el=document.createElement('div');el.className='exp-f';
+    el.textContent=it[Math.floor(Math.random()*it.length)];
+    el.style.cssText='left:'+Math.random()*100+'vw;top:'+Math.random()*100+'vh;font-size:'+(1+Math.random()*1.8)+'rem;--tx:'+((Math.random()-.5)*700)+'px;--ty:'+((Math.random()-.5)*700)+'px;animation-duration:'+(1.2+Math.random()*1.5)+'s;';
+    ex.appendChild(el);
+  }
+  setTimeout(function(){ex.style.display='none';},3500);
+}
+
+// === RAIN — FIXED VERSION ===
+var notes=['তোমাকে ভালোবাসি 💕','তুমি অসাধারণ 🌸','আমার মাইশা ❤️','তুমি সুন্দর 🌹','আমার জান্নাত 🌺','তোমার হাসি চাই 💖','আমার সবকিছু ✨','তুমি বিশেষ 🌷','আল্লাহর উপহার 🤲','ভালো থেকো 💕','তুমি পরিপূর্ণ 🌸','আমার স্বপ্ন তুমি 💫','তুমি আমার শান্তি 🌙','তোমাকে নিয়ে স্বপ্ন দেখি ⭐','তুমি আমার দোয়া 🤍','চিরকাল পাশে থাকবো 🌺'];
+
+function startRain(){
+  var container=document.getElementById('rain-container');
+  var btn=document.getElementById('rainBtn');
+  btn.disabled=true;
+  btn.innerHTML='<span class="icon">🌧️</span> বৃষ্টি ঝরছে...';
+  btn.style.opacity='.7';
+
+  for(var i=0;i<40;i++){
+    (function(idx){
+      setTimeout(function(){
+        var el=document.createElement('div');
+        el.className='love-note';
+        var leftPct=Math.random()*90;
+        var dur=3.5+Math.random()*4;
+        el.textContent=notes[Math.floor(Math.random()*notes.length)];
+        el.style.left=leftPct+'%';
+        el.style.animationDuration=dur+'s';
+        el.style.animationDelay='0s';
+        container.appendChild(el);
+        setTimeout(function(){
+          if(el.parentNode) el.parentNode.removeChild(el);
+        },(dur+0.5)*1000);
+      },idx*120);
+    })(i);
+  }
+
+  setTimeout(function(){
+    btn.disabled=false;
+    btn.innerHTML='<span class="icon">💕</span> আবার বৃষ্টি শুরু করো';
+    btn.style.opacity='1';
+  },6000);
+}
+
+// === SCROLL REVEAL ===
+var ro=new IntersectionObserver(function(en){
+  en.forEach(function(e){if(e.isIntersecting)e.target.classList.add('visible');});
+},{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(function(el){ro.observe(el);});
+</script>
+</body>
+</html>
